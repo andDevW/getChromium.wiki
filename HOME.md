@@ -11,12 +11,12 @@ ___
 #about the Chromium browser
 ######You don't need getChromium to use the Chromium browser.
 ######Chromium APK courtesy of the Chromium team https://www.chromium.org/
-######Other Ways of Getting Chromium:https://www.chromium.org/getting-involved/download-chromium
+######Other Ways of Getting the Chromium browser:https://www.chromium.org/getting-involved/download-chromium
   
 
 
 
-#********# ********get getChromium
+#how to get getChromium:
 # [DOWNLOAD LATEST APK](https://github.com/andDevW/getChromium/releases/download/v2.1/app-release.apk)
 ## [RELEASES](https://github.com/andDevW/getChromium/releases/)
 [![F-Droid](https://f-droid.org/wiki/images/0/06/F-Droid-button_get-it-on.png)](https://f-droid.org/repository/browse/?fdcategory=Internet&fdid=com.anddevw.getchromium&fdpage=3)
